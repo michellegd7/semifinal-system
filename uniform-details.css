@@ -1,0 +1,271 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #e63946;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+select,
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d62828;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+.price {
+    color: #2a9d8f;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.stock-info {
+    color: #666;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.stock-info.out-of-stock {
+    color: #e63946;
+    font-weight: bold;
+}
+
+.stock-info.low-stock {
+    color: #ff9800;
+    font-weight: bold;
+}
+
+.success {
+    background: #d4edda;
+    color: #155724;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.back {
+    display: inline-block;
+    margin-bottom: 15px;
+    background: #2a9d8f;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.qty-btn {
+    width: 35px;
+    height: 35px;
+
+    background: white;
+    color: #e63946;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+.qty-btn:hover {
+    background: #e63946;
+    color: white;
+}
+
+.qty-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    border-color: #999;
+    color: #999;
+}
+
+.qty-btn:disabled:hover {
+    background: white;
+    color: #999;
+}
+
+.qty-input {
+    width: 60px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px;
+    margin: 0;
+}
+
+.downpayment-box {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.downpayment-box h4 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.btn-group button {
+    margin: 0;
+    padding: 10px;
+    background: #f5f5f5;
+    color: #333;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    flex: 1;
+    border-radius: 4px;
+}
+
+.btn-group button.active {
+    background: #e63946;
+    color: white;
+    border-color: #e63946;
+}
+
+.btn-group button:hover {
+    background: #e0e0e0;
+}
+
+.btn-group button.active:hover {
+    background: #d62828;
+}
+
+.btn-group button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.breakdown {
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 12px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.payment-box {
+    margin-top: 15px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.payment-option:hover {
+    border-color: #999;
+}
+
+.payment-option.selected {
+    border-color: #e63946;
+    border-width: 2px;
+}
+
+.payment-option.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.payment-option.disabled:hover {
+    border-color: #ddd;
+}
+
+.payment-option input {
+    margin: 0 10px 0 0;
+}
+
+.payment-option input:disabled {
+    cursor: not-allowed;
+}
+
+#custom-size {
+    display: none;
+    margin-top: 10px;
+}
+
+.out-of-stock-btn {
+    background: #999 !important;
+    cursor: not-allowed !important;
+}
+
+.out-of-stock-btn:hover {
+    background: #999 !important;
+}
+
+.custom-dp-note {
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-size: 13px;
+}
